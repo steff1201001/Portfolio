@@ -249,6 +249,7 @@ function IllustratedAvatar() {
             key={i}
             x="146"
             y={281 + i * 11}
+            width="8"
             height="4"
             rx="2"
             fill={i === 1 ? "#f9a8d4" : "#5eead4"}
