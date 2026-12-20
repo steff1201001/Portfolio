@@ -60,7 +60,7 @@ export const projects = [
       "End-to-end RAG over synthetic banking policy and product documents. Dense embeddings + BM25 fused with reciprocal rank fusion, reranking and metadata filtering, explicit source citations, and a confidence-based refusal for out-of-scope questions.",
     highlights: ["Golden evaluation set", "Recall · citation accuracy · faithfulness", "FastAPI endpoint + demo UI"],
     stack: ["Python", "LangChain/LlamaIndex", "BM25", "Reranking", "FastAPI", "Chroma/pgvector"],
-    repo: "https://github.com/YOUR-GITHUB/banking-hybrid-rag",
+    repo: "https://github.com/steff1201001/hybrid-rag-banking-policies",
     demo: null, // add live URL when deployed
   },
   {
@@ -71,7 +71,7 @@ export const projects = [
       "Stateful LangGraph system for simulated credit-card and banking inquiries, with agents for intent routing, knowledge retrieval, tool-based resolution, compliance checking and escalation.",
     highlights: ["Mock tools: account, transactions, cases", "Short- & long-term memory", "Human-in-the-loop + audit log"],
     stack: ["LangGraph", "Tool calling", "Pydantic", "Memory", "Python"],
-    repo: "https://github.com/YOUR-GITHUB/banking-multi-agent-orchestrator",
+    repo: "https://github.com/steff1201001/multi-agent-cs-orchestrator",
     demo: null,
   },
   {
@@ -82,7 +82,7 @@ export const projects = [
       "The banking RAG system as a containerized FastAPI service — request validation, error handling, config management, health checks — plus a reusable evaluation harness and structured observability.",
     highlights: ["Precision/recall, LLM-as-judge, latency, cost", "JSON + human-readable eval reports", "Audit logging & PII notes"],
     stack: ["FastAPI", "Docker", "Eval harness", "Observability", "Python"],
-    repo: "https://github.com/YOUR-GITHUB/rag-service-eval-harness",
+    repo: "https://github.com/steff1201001/production-rag-eval-harness",
     demo: null,
   },
 ];
