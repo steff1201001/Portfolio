@@ -35,11 +35,7 @@ No config change is needed for the repo name: `vite.config.js` uses relative pat
 | Avatar illustration + floating cards | `src/components/Avatar.jsx` |
 | Scroll reveal, 3D tilt cards | `src/components/ui.jsx` |
 
-**Before publishing, replace the placeholders in `src/data/content.js`:**
-- `links.linkedin`, `links.github`
-- each project's `repo` URL, and `demo` once a project is live
-- each project's `status`: change `"In progress"` to `"Live"` when it ships
-- drop your resume into `public/resume.pdf` (the "Download resume" button points there)
+LinkedIn, GitHub, the three project repository links, and `public/resume.pdf` are filled in. Project status stays `"In progress"` until a project has a public demo URL. When a demo is live, set that project's `demo` and change `status` to `"Live"` in `src/data/content.js`.
 
 ## Avatar
 
