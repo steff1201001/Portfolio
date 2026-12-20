@@ -342,7 +342,7 @@ function Contact() {
                 className="rounded-xl border border-slate-200 bg-white/60 p-4 transition hover:-translate-y-1 hover:border-teal-400 dark:border-white/10 dark:bg-white/5"
               >
                 <p className="font-mono text-xs uppercase tracking-wider text-teal-500 dark:text-teal-300">{label}</p>
-                <p className="mt-1 truncate text-sm font-semibold text-slate-800 dark:text-slate-100">{text}</p>
+                <p className="mt-1 break-all text-sm font-semibold text-slate-800 dark:text-slate-100">{text}</p>
               </a>
             ))}
           </div>
