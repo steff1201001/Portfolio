@@ -3,6 +3,8 @@
 Single-page portfolio for Forward Deployed Engineer / Applied AI roles.
 React + Vite, Tailwind CSS, Framer Motion. Dark theme by default with a light toggle. Deploys to GitHub Pages.
 
+Live site: https://steff1201001.github.io/Portfolio/
+
 ## Run locally
 
 Requires Node.js 18+.
