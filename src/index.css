@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans antialiased transition-colors duration-300;
+    @apply dark:bg-ink-950 dark:text-slate-200;
+  }
+  ::selection { @apply bg-teal-400/30; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .card {
+    @apply rounded-2xl border border-slate-200 bg-white/80 backdrop-blur
+           dark:border-white/10 dark:bg-ink-900/70;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium
+           border-slate-200 bg-white text-slate-700
+           dark:border-white/10 dark:bg-white/5 dark:text-slate-300;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-teal-400 via-sky-400 to-blush-300 bg-clip-text text-transparent;
+  }
+}
+
+/* Soft background glow + grid behind the page */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(148,163,184,0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148,163,184,0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 30%, transparent 75%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ───────── Character animations (Characters.jsx + Avatar.jsx) ───────── */
+.anim-blink { animation: blink 4.5s infinite; }
+@keyframes blink { 0%, 90%, 100% { transform: scaleY(1); } 93% { transform: scaleY(0.1); } }
+
+.anim-wave { animation: wave 1.4s ease-in-out infinite; }
+@keyframes wave { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(16deg); } }
+
+.anim-pop { animation: pop 4s ease-out infinite; }
+@keyframes pop { 0%, 8% { transform: scale(0); opacity: 0; } 16%, 80% { transform: scale(1); opacity: 1; } 90%, 100% { transform: scale(0.6); opacity: 0; } }
+
+.anim-toss { animation: toss 1.4s ease-in-out infinite; }
+@keyframes toss { 0%, 100% { transform: translateY(18px); } 50% { transform: translateY(-14px); } }
+
+.anim-juggle { animation: juggle 1.4s ease-in-out infinite; }
+@keyframes juggle { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-10deg); } }
+
+.anim-peek { animation: peek 6s ease-in-out infinite; }
+@keyframes peek { 0%, 12% { transform: translateX(90px); } 26%, 74% { transform: translateX(0); } 50% { transform: translateX(8px); } 88%, 100% { transform: translateX(90px); } }
+.anim-peek-fingers { animation: fingers 6s ease-in-out infinite; }
+@keyframes fingers { 0%, 14% { opacity: 0; } 24%, 76% { opacity: 1; } 86%, 100% { opacity: 0; } }
+.anim-led { animation: led 1.8s steps(2) infinite; }
+@keyframes led { 50% { opacity: 0.25; } }
+
+.anim-grow { animation: grow 3.2s ease-in-out infinite; }
+@keyframes grow { 0% { transform: scaleY(0.2); } 40%, 85% { transform: scaleY(1); } 100% { transform: scaleY(0.2); } }
+.anim-draw { stroke-dasharray: 90; animation: draw 3.2s ease-in-out infinite; }
+@keyframes draw { 0% { stroke-dashoffset: 90; } 40%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 90; } }
+.anim-point { animation: point 1.6s ease-in-out infinite; }
+@keyframes point { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-7deg); } }
+
+.anim-tassel { animation: tassel 2s ease-in-out infinite; }
+@keyframes tassel { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+.anim-read { animation: read 3s ease-in-out infinite; }
+@keyframes read { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.anim-idea { animation: idea 5s ease-out infinite; }
+@keyframes idea { 0%, 40% { transform: scale(0); opacity: 0; } 50%, 85% { transform: scale(1); opacity: 1; } 95%, 100% { transform: scale(0.4); opacity: 0; } }
+
+.anim-throw { animation: throw 3s ease-in-out infinite; }
+@keyframes throw { 0%, 30% { transform: rotate(0deg); } 38% { transform: rotate(-22deg); } 48% { transform: rotate(18deg); } 60%, 100% { transform: rotate(0deg); } }
+.anim-plane { animation: plane 3s ease-in infinite; }
+@keyframes plane {
+  0%, 44% { transform: translate(172px, 92px) rotate(-20deg); opacity: 1; }
+  80% { transform: translate(250px, 30px) rotate(-12deg); opacity: 1; }
+  90%, 100% { transform: translate(270px, 24px) rotate(-10deg); opacity: 0; }
+}
+.anim-trail { animation: trail 3s linear infinite; }
+@keyframes trail { 0%, 44% { opacity: 0; } 55%, 80% { opacity: 0.7; } 100% { opacity: 0; } }
+
+/* Floating sway for the section characters */
+.char-float { animation: charFloat 5s ease-in-out infinite; }
+@keyframes charFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+/* Fade the bottom of each section character into the page */
+.char-float svg { mask-image: linear-gradient(to bottom, black 78%, transparent); -webkit-mask-image: linear-gradient(to bottom, black 78%, transparent); }
