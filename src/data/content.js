@@ -12,12 +12,11 @@ export const profile = {
     "Applied AI engineer moving into forward deployed engineering. Brings 2.5 years of Python engineering and customer-facing work in regulated banking and credit card operations at HSBC and Synchrony Financial, plus a Master's in Business Analytics with an Artificial Intelligence specialization from the University of North Texas. Builds production-style AI systems in Python: hybrid RAG with evaluation harnesses, LangGraph multi-agent workflows with human-in-the-loop and audit logging, and containerized FastAPI services.",
   currently: "Building and evaluating RAG and multi-agent systems for banking use cases.",
 
-  // TODO: replace the placeholder links below.
   links: {
     email: "riyankasteffy22@gmail.com",
-    linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN",
-    github: "https://github.com/YOUR-GITHUB",
-    resume: "./resume.pdf", // drop resume.pdf into /public
+    linkedin: "https://www.linkedin.com/in/riyanka-steffy-232aa61ba/",
+    github: "https://github.com/steff1201001",
+    resume: "./resume.pdf",
   },
 
   // AVATAR: leave null to use the built-in animated illustration.
